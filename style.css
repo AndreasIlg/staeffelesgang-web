@@ -1,0 +1,145 @@
+/* StäffelesGang website: same paper, black and Stuttgart yellow as the app */
+
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  src: url('fonts/BarlowSemiCondensed_600SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  src: url('fonts/BarlowSemiCondensed_700Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --paper: #f3f3f1;
+  --ink: #000000;
+  --ink-soft: #55554f;
+  --yellow: #ffcc00;
+  --step-open: #e2e2de;
+  --display: 'Barlow Semi Condensed', 'Arial Narrow', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+/* The ten ranks as a Stäffele: the one bold thing on the page */
+.stairs {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 72px;
+  margin-bottom: 1.25rem;
+}
+
+.stairs span {
+  flex: 1;
+  background: var(--yellow);
+  border-radius: 3px 3px 0 0;
+}
+
+.stairs span:nth-child(1) { height: 10%; }
+.stairs span:nth-child(2) { height: 20%; }
+.stairs span:nth-child(3) { height: 30%; }
+.stairs span:nth-child(4) { height: 40%; }
+.stairs span:nth-child(5) { height: 50%; }
+.stairs span:nth-child(6) { height: 60%; background: var(--step-open); }
+.stairs span:nth-child(7) { height: 70%; background: var(--step-open); }
+.stairs span:nth-child(8) { height: 80%; background: var(--step-open); }
+.stairs span:nth-child(9) { height: 90%; background: var(--step-open); }
+.stairs span:nth-child(10) { height: 100%; background: var(--step-open); }
+
+h1,
+h2 {
+  font-family: var(--display);
+  line-height: 1.1;
+  margin: 0;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 2.6rem;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 1.35rem;
+  margin-top: 2.2rem;
+  margin-bottom: 0.35rem;
+}
+
+p {
+  margin: 0 0 0.9rem;
+}
+
+.lead {
+  font-size: 1.15rem;
+  margin-top: 0.6rem;
+}
+
+.meta {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+a {
+  color: var(--ink);
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  background: var(--yellow);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.contact {
+  display: inline-block;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+nav {
+  margin-bottom: 2rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--step-open);
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+footer a {
+  color: var(--ink-soft);
+}
